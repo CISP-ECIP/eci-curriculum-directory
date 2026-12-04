@@ -1,0 +1,59 @@
+[
+  {
+    "date": "2026-12-04",
+    "grade": { "en": "Grades 9-10", "fr": "9e-10e année" },
+    "subject": { "en": "Science", "fr": "Sciences" },
+    "title": { "en": "French resources on cells, genetics and astronomy", "fr": "Ressources en français sur les cellules, la génétique et l'astronomie" },
+    "links": [
+      { "name": "Alloprof – La division cellulaire (mitose et méiose)", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/la-division-cellulaire-s1320" },
+      { "name": "Alloprof – La génétique : hérédité, génotype et phénotype", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/l-heredite-genotype-et-phenotype-s1229" },
+      { "name": "Alloprof – Les croisements (les lois de Mendel)", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/les-croisements-les-lois-de-mendel-s1235" },
+      { "name": "Alloprof – L'espace : la hiérarchie de l'Univers", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/l-espace-secondaire-3-s1386s3" },
+      { "name": "Alloprof – Le système solaire", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/le-systeme-solaire-s1390" }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "grade": { "en": "Grades 9-10", "fr": "9e-10e année" },
+    "subject": { "en": "Science", "fr": "Sciences" },
+    "title": { "en": "French resources on chemical compounds and forms of energy", "fr": "Ressources en français sur les composés chimiques et les formes d'énergie" },
+    "links": [
+      { "name": "Alloprof – Les liaisons ionique et covalente", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/les-liaisons-covalente-et-ionique-s1070" },
+      { "name": "Alloprof – L'organisation de la matière", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/l-organisation-de-la-matiere-secondaire-4-s1101s4" },
+      { "name": "Alloprof – Les formes d'énergie", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/les-formes-d-energie-secondaire-4-s1081s4" },
+      { "name": "Alloprof – L'énergie potentielle gravitationnelle et l'énergie cinétique", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/l-energie-potentielle-et-l-energie-cinetique-s1098" },
+      { "name": "Alloprof – La fission et la fusion nucléaire", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/les-types-de-transformations-nucleaires-fission-s1119" }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "grade": { "en": "Grades 9-10", "fr": "9e-10e année" },
+    "subject": { "en": "Math, Science and Social Studies", "fr": "Mathématiques, sciences et sciences humaines" },
+    "title": { "en": "French resources for the January to June topics", "fr": "Ressources en français pour les thèmes de janvier à juin" },
+    "links": [
+      { "name": "Alloprof – La méthode de comparaison", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/la-methode-de-comparaison-m1087" },
+      { "name": "Alloprof – La méthode de substitution", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/la-methode-de-substitution-m1088" },
+      { "name": "Alloprof – La méthode de réduction (élimination)", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/la-methode-de-reduction-elimination-m1089" },
+      { "name": "Alloprof – La multiplication d'expressions algébriques", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/la-multiplication-d-expressions-algebriques-secondaire-3-et-4-m1074s34" },
+      { "name": "Alloprof – Les suites et la régularité", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/les-suites-et-la-regularite-m1096" },
+      { "name": "Alloprof – Le tableau périodique des éléments", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/le-tableau-periodique-des-elements-secondaire-4-s1118s4" },
+      { "name": "Alloprof – Le balancement d'une équation chimique", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/le-balancement-d-une-equation-chimique-s1072" },
+      { "name": "Alloprof – Les circuits électriques et leurs symboles", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/les-circuits-electriques-et-leurs-symboles-s1158" },
+      { "name": "L'Encyclopédie canadienne – Deuxième Guerre mondiale", "url": "https://www.thecanadianencyclopedia.ca/fr/article/deuxieme-guerre-mondiale" },
+      { "name": "L'Encyclopédie canadienne – Le Canada et la Guerre froide", "url": "https://www.thecanadianencyclopedia.ca/fr/article/guerre-froide" },
+      { "name": "L'Encyclopédie canadienne – Mondialisation", "url": "https://www.thecanadianencyclopedia.ca/fr/article/mondialisation" }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "grade": { "en": "Grades 9-10", "fr": "9e-10e année" },
+    "subject": { "en": "Math, Science and Social Studies", "fr": "Mathématiques, sciences et sciences humaines" },
+    "title": { "en": "French resources for the November-December topics", "fr": "Ressources en français pour les thèmes de novembre-décembre" },
+    "links": [
+      { "name": "Alloprof – Les fonctions polynomiales de degré 0 et 1", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/les-fonctions-polynomiales-de-degre-0-et-1-affin-m1120" },
+      { "name": "GeoGebra – Fonction affine : cours et exercices", "url": "https://www.geogebra.org/m/atmfz7uu" },
+      { "name": "Alloprof – L'ADN, les gènes et les chromosomes", "url": "https://www.alloprof.qc.ca/fr/eleves/bv/sciences/l-adn-les-genes-et-les-chromosomes-secondaire-4-s1227s4" },
+      { "name": "L'Encyclopédie canadienne – La crise des années 1930 au Canada", "url": "https://www.thecanadianencyclopedia.ca/fr/article/great-depression" }
+    ]
+  }
+]

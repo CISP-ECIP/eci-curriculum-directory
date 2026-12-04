@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newly added | Nouveautés</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#262A2E; --red:#C8102E; --paper:#FBF8F3; --card:#FFFFFF; --line:#E6E0D6; --muted:#5E646B;
+  --st-red:#C8102E; --st-blue:#1F5FA8; --st-purple:#6B3FA0; --st-black:#262A2E;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",Calibri,Arial,sans-serif;font-size:16px;line-height:1.5}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 40px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:3px solid var(--red);padding-bottom:14px;margin-bottom:18px}
+h1{font-family:Fraunces,Cambria,serif;font-size:clamp(26px,4vw,38px);line-height:1.1;margin:0}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:600;margin:0 0 6px}
+.lang{display:flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;padding:6px 14px;font:600 14px "Libre Franklin",sans-serif;cursor:pointer;color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.intro{max-width:760px;color:var(--muted);margin:0 0 16px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font:600 14px "Libre Franklin",sans-serif;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.day{margin:0 0 22px}
+.day h2{font-family:Fraunces,Cambria,serif;font-size:20px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.card{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 10px}
+.card.res{border-left:6px solid var(--red)}
+.cover{flex:0 0 64px;width:64px;height:92px;border-radius:4px;overflow:hidden;background:var(--paper);display:flex;align-items:center;justify-content:center}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:Fraunces,serif;font-size:28px;font-weight:700}
+.body{min-width:0;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px}
+.tag{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 9px;background:var(--paper);color:var(--muted)}
+.tag.type-book{background:var(--ink);color:#fff}
+.tag.type-res{background:var(--red);color:#fff}
+.tag.st{color:#fff}
+.title{font-weight:600;font-size:17px;line-height:1.3;margin:0}
+.title a{color:var(--ink);text-decoration:none}
+.title a:hover{color:var(--red);text-decoration:underline}
+.meta{color:var(--muted);font-size:14px;margin:2px 0 0}
+.vols{margin:6px 0 0;padding:0 0 0 18px;font-size:14px;color:var(--muted)}
+.vols a{color:var(--ink)}
+.links{margin:8px 0 0;padding:0 0 0 18px;font-size:15px}
+.links li{margin:2px 0}
+.links a{color:var(--ink)}
+.links a:hover{color:var(--red)}
+.more{display:block;margin:6px auto 0;border:0;background:var(--ink);color:#fff;font:600 15px "Libre Franklin",sans-serif;padding:9px 18px;border-radius:6px;cursor:pointer}
+.more:hover{background:var(--red)}
+.empty{color:var(--muted)}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:var(--red)}
+@media (max-width:560px){.cover{flex-basis:52px;width:52px;height:76px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <p class="kicker" data-i18n="kicker"></p>
+      <h1 data-i18n="title"></h1>
+    </div>
+    <div class="lang" role="group" aria-label="Language / Langue">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="fr">FR</button>
+    </div>
+  </header>
+  <p class="intro" data-i18n="intro"></p>
+  <div class="filters" role="group" aria-label="Filter">
+    <button type="button" data-f="all" data-i18n="fAll"></button>
+    <button type="button" data-f="book" data-i18n="fBooks"></button>
+    <button type="button" data-f="res" data-i18n="fRes"></button>
+  </div>
+  <div id="feed"></div>
+  <footer>
+    <span data-i18n="suggest"></span>
+    <span><a href="https://library.ecb-cbs.ca/cgi-bin/koha/opac-page.pl?page_id=7" target="_top" data-i18n="dir"></a></span>
+  </footer>
+</div>
+
+<script>
+const OPAC = "https://library.ecb-cbs.ca/cgi-bin/koha/";
+const PAGE = 25;
+
+const UI = {
+  en:{kicker:"Library", title:"Newly added",
+      intro:"The latest books on our shelves and the newest online resources added to the Curriculum Resource Directory, newest first.",
+      fAll:"All", fBooks:"Books", fRes:"Online resources",
+      book:"Book", res:"Online resource", books:"books", more:"Show more", empty:"Nothing new here yet.",
+      loading:"Loading…", eng:"English", fre:"French",
+      suggest:"Teachers: send resource suggestions to Mr. Jack and they will be added to the directory.",
+      dir:"Curriculum Resource Directory",
+      st:{RED:"K-4",BLUE:"Grades 5-8",PURPLE:"Grades 9-12",BLACK:"Reference"}},
+  fr:{kicker:"Bibliothèque", title:"Nouveautés",
+      intro:"Les derniers livres arrivés sur nos rayons et les nouvelles ressources en ligne ajoutées au Répertoire des ressources du curriculum, des plus récents aux plus anciens.",
+      fAll:"Tout", fBooks:"Livres", fRes:"Ressources en ligne",
+      book:"Livre", res:"Ressource en ligne", books:"livres", more:"Afficher plus", empty:"Rien de nouveau pour l'instant.",
+      loading:"Chargement…", eng:"Anglais", fre:"Français",
+      suggest:"Enseignants : envoyez vos suggestions de ressources à M. Jack pour qu'elles soient ajoutées au répertoire.",
+      dir:"Répertoire des ressources du curriculum",
+      st:{RED:"Mat.-4e",BLUE:"5e-8e",PURPLE:"9e-12e",BLACK:"Référence"}}
+};
+const ST_COLOR = {RED:"var(--st-red)",BLUE:"var(--st-blue)",PURPLE:"var(--st-purple)",BLACK:"var(--st-black)"};
+
+let lang = (navigator.language||"en").toLowerCase().startsWith("fr") ? "fr" : "en";
+let filter = "all", shown = PAGE;
+let resources = null, books = null;
+
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clean = s => String(s||"").replace(/\s+/g," ").replace(/[\s\/:;,.=]+$/,"").trim();
+const isbnOf = s => { const m = String(s||"").replace(/-/g,"").match(/\d{13}|\d{9}[\dX]/i); return m ? m[0] : ""; };
+const author = s => { const a = String(s||"").replace(/\s+/g," ").replace(/[\s,;:\/]+$/,"").replace(/(?<!\b[A-Z])\.$/,"").trim(); if(!a) return ""; const p = a.split(",").map(x=>x.trim()).filter(Boolean); return p.length>1 ? (p[1]+" "+p[0]) : a; };
+
+function fmtDate(d){
+  const dt = new Date(d+"T12:00:00");
+  return dt.toLocaleDateString(lang==="fr"?"fr-CA":"en-CA",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+}
+
+function bookEntries(){
+  if(!books) return [];
+  const groups = new Map();
+  for(const b of books){
+    if(!b || !b.added) continue;
+    const t = clean(b.title);
+    const key = b.added+"|"+t.toLowerCase()+"|"+clean(b.author).toLowerCase();
+    const sub = clean([b.subtitle,b.part_number,b.part_name].filter(Boolean).join(" "));
+    if(!groups.has(key)) groups.set(key,{kind:"book",date:b.added,title:t,author:author(b.author),items:[]});
+    groups.get(key).items.push({id:b.biblionumber,sub,isbn:isbnOf(b.isbn),cn:clean(b.callnumber),st:(b.sticker||"").toUpperCase()});
+  }
+  return [...groups.values()];
+}
+
+function entries(){
+  const res = (resources||[]).map(r=>({kind:"res",date:r.date,r}));
+  let all = [...res, ...bookEntries()];
+  if(filter!=="all") all = all.filter(e=>e.kind===filter);
+  all.sort((a,b)=> a.date<b.date?1:a.date>b.date?-1:(a.kind===b.kind?0:(a.kind==="res"?-1:1)));
+  return all;
+}
+
+function isbn10(i){
+  if(i.length===10) return i;
+  if(i.length!==13 || !i.startsWith("978")) return "";
+  const core = i.slice(3,12); let s = 0;
+  for(let k=0;k<9;k++) s += (10-k)*Number(core[k]);
+  const c = (11 - s%11) % 11;
+  return core + (c===10 ? "X" : String(c));
+}
+// Try the library's own cover first, then Amazon, Google Books and Open Library; fall back to a coloured tile.
+function coverSources(it){
+  const list = [`${OPAC}opac-image.pl?thumbnail=1&biblionumber=${it.id}`];
+  if(it.isbn){
+    const i10 = isbn10(it.isbn);
+    if(i10) list.push(`https://images-na.ssl-images-amazon.com/images/P/${i10}.01.MZZZZZZZ.jpg`);
+    list.push(`https://covers.openlibrary.org/b/isbn/${it.isbn}-M.jpg?default=false`);
+    list.push(`gb:${it.isbn}`);
+  }
+  return list;
+}
+function nextCover(img){
+  const srcs = img.dataset.srcs.split("|");
+  const n = Number(img.dataset.n||0) + 1;
+  if(n >= srcs.length){ img.outerHTML = img.dataset.ph; return; }
+  img.dataset.n = n;
+  if(srcs[n].startsWith("gb:")){
+    // Google Books: only use a cover the API says exists (its direct image links show a "not available" picture).
+    fetch("https://www.googleapis.com/books/v1/volumes?q=isbn:"+srcs[n].slice(3))
+      .then(r=>r.json())
+      .then(j=>{ const l = j.items && j.items[0].volumeInfo.imageLinks; if(l && l.thumbnail) img.src = l.thumbnail.replace("http:","https:"); else nextCover(img); })
+      .catch(()=>nextCover(img));
+    return;
+  }
+  img.src = srcs[n];
+}
+function coverLoaded(img){ if(img.naturalWidth < 20) nextCover(img); }
+function coverHtml(it, title, st){
+  const color = ST_COLOR[st] || "var(--muted)";
+  const ph = `<div class="ph" style="background:${color}">${esc((title||"?").charAt(0).toUpperCase())}</div>`;
+  const srcs = coverSources(it);
+  return `<img alt="" loading="lazy" src="${srcs[0]}" data-srcs="${esc(srcs.join("|"))}" data-n="0" onload="coverLoaded(this)" onerror="nextCover(this)" data-ph='${ph.replace(/'/g,"&#39;")}'>`;
+}
+
+function bookCard(e){
+  const t = UI[lang], first = e.items[0];
+  const lng = /^FRE/.test(first.cn) ? t.fre : (/^ENG/.test(first.cn) ? t.eng : "");
+  const tags = [`<span class="tag type-book">${t.book}</span>`];
+  if(first.st && t.st[first.st]) tags.push(`<span class="tag st" style="background:${ST_COLOR[first.st]}">${t.st[first.st]}</span>`);
+  if(lng) tags.push(`<span class="tag">${lng}</span>`);
+  const multi = e.items.length>1;
+  const head = multi
+    ? `${esc(e.title)} <span class="meta">(${e.items.length} ${t.books})</span>`
+    : `<a href="${OPAC}opac-detail.pl?biblionumber=${first.id}" target="_top">${esc(e.title)}${first.sub?": "+esc(first.sub):""}</a>`;
+  const meta = [e.author, first.cn].filter(Boolean).map(esc).join(" · ");
+  const vols = multi ? `<ul class="vols">${e.items.map(i=>`<li><a href="${OPAC}opac-detail.pl?biblionumber=${i.id}" target="_top">${esc(i.sub||e.title)}</a></li>`).join("")}</ul>` : "";
+  return `<div class="card"><div class="cover">${coverHtml(first,e.title,first.st)}</div><div class="body"><div class="tags">${tags.join("")}</div><p class="title">${head}</p>${meta?`<p class="meta">${meta}</p>`:""}${vols}</div></div>`;
+}
+
+function resCard(e){
+  const t = UI[lang], r = e.r;
+  const tags = `<span class="tag type-res">${t.res}</span><span class="tag">${esc(r.grade[lang])}</span><span class="tag">${esc(r.subject[lang])}</span>`;
+  const links = `<ul class="links">${r.links.map(l=>`<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a></li>`).join("")}</ul>`;
+  return `<div class="card res"><div class="body"><div class="tags">${tags}</div><p class="title">${esc(r.title[lang])}</p>${links}</div></div>`;
+}
+
+function render(){
+  const t = UI[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=t[el.dataset.i18n]);
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+  document.querySelectorAll(".filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
+  const feed = document.getElementById("feed");
+  if(resources===null && books===null){ feed.innerHTML = `<p class="empty">${t.loading}</p>`; return; }
+  const all = entries();
+  if(!all.length){ feed.innerHTML = `<p class="empty">${t.empty}</p>`; return; }
+  const list = all.slice(0,shown);
+  let html = "", cur = null;
+  for(const e of list){
+    if(e.date!==cur){ if(cur) html += "</section>"; cur = e.date; html += `<section class="day"><h2>${esc(fmtDate(e.date))}</h2>`; }
+    html += e.kind==="book" ? bookCard(e) : resCard(e);
+  }
+  if(cur) html += "</section>";
+  if(all.length>shown) html += `<button type="button" class="more" id="more">${t.more}</button>`;
+  feed.innerHTML = html;
+  const m = document.getElementById("more"); if(m) m.onclick = ()=>{ shown += PAGE; render(); };
+  postHeight();
+}
+
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;render();});
+document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{filter=b.dataset.f;shown=PAGE;render();});
+
+function postHeight(){
+  if(window.parent!==window){
+    window.parent.postMessage({source:"eci-newly-added",height:Math.ceil(document.querySelector(".wrap").getBoundingClientRect().height)+20},"*");
+  }
+}
+new ResizeObserver(postHeight).observe(document.body);
+
+// Books arrive from the OPAC page, which reads the "Newly added books" Koha report.
+window.addEventListener("message",ev=>{
+  const d = ev.data;
+  if(d && d.source==="eci-newly-added-books" && Array.isArray(d.books)){ books = d.books; render(); }
+});
+
+// Online resources live in newly-added.json next to this page.
+(window.__RESOURCES ? Promise.resolve(window.__RESOURCES) : fetch("newly-added.json",{cache:"no-cache"}).then(r=>r.json()))
+  .then(j=>{ resources = Array.isArray(j)?j:[]; render(); })
+  .catch(()=>{ resources = []; render(); });
+
+if(window.parent!==window) window.parent.postMessage({source:"eci-newly-added",ready:true},"*");
+else books = [];
+render();
+</script>
+</body>
+</html>
